@@ -9,6 +9,11 @@ prefixes: []            # 例：["120.197.0.0/16"]
 tags: ["bgp", "incident"]
 summary: ""
 evidence_confidence: "" # high / medium / low
+ShowToc: true
+TocOpen: false
+ShowReadingTime: true
+ShowBreadCrumbs: true
+ShowPostNavLinks: true
 ---
 
 ## 执行摘要

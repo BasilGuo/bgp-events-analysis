@@ -42,6 +42,8 @@ serve:
 
 build:
 	$(HUGO) --gc --minify
+	npx -y pagefind --site public --force-language zh
+	python3 -m http.server 8888 -d public
 
 # 把某篇文章目录下的 png/jpg 全部转 webp 并删原图
 pic2webp:

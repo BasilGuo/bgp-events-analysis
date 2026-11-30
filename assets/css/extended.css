@@ -1,0 +1,56 @@
+/* PaperMod 文章内 Markdown 表格：等宽 + 全内容换行 + 无 scroll-x */
+.post-content table {
+  display: table !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  table-layout: fixed !important;   /* 关键：列宽按容器分，不被长串撑开 */
+  box-sizing: border-box;
+  margin: 1em 0;
+  word-break: normal;
+}
+
+.post-content thead,
+.post-content tbody,
+.post-content tr,
+.post-content th,
+.post-content td {
+  min-width: 0 !important;
+  max-width: none;
+  white-space: normal !important;   /* 关键：禁止 nowrap */
+  overflow-wrap: anywhere !important; /* 长 URL/哈希/无空格串也能断 */
+  word-break: break-word;
+  vertical-align: top;
+}
+
+/* 干掉任何外层横滚容器（如果你之前用 shortcode 包过 div.table-container 也一并覆盖） */
+.post-content .table-container,
+.post-content .table-wrapper {
+  overflow-x: visible !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+/* 行内代码在单元格里也要断行 */
+.post-content td code,
+.post-content th code {
+  white-space: normal !important;
+  word-break: break-all;
+}
+
+/* 手机端同样规则，不切 block */
+@media (max-width: 768px) {
+  .post-content table {
+    display: table !important;
+    width: 100% !important;
+    table-layout: fixed !important;
+    font-size: 0.92em;
+  }
+  .post-content th,
+  .post-content td {
+    min-width: 0 !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+  }
+}

@@ -8,6 +8,11 @@ regulators: []          # 例：["MIIT", "FCC"]
 tags: ["policy", "interconnection"]
 summary: ""
 evidence_confidence: "" # high / medium / low
+ShowToc: true
+TocOpen: false
+ShowReadingTime: true
+ShowBreadCrumbs: true
+ShowPostNavLinks: true
 ---
 
 **事件性质：** <!-- 路由攻击 / 技术故障 / 政策监管 / 互联调整 / 产业变化 -->
