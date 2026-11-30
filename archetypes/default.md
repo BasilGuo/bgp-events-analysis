@@ -1,7 +1,7 @@
 ---
 title: "{{ replace .File.ContentBaseName "-" " " | title }}"
 date: {{ .Date }}
-draft: true
+draft: false
 analysis_type: "security-incident"
 severity: ""            # critical / high / medium / low
 asns: []                # 例：["AS402425", "AS198474"]

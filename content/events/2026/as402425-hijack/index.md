@@ -2,7 +2,7 @@
 ---
 title: "AS402425 跨境 BGP 路由劫持与 DNS 篡改事件"
 date: 2026-11-13T00:00:00+08:00
-draft: true
+draft: false
 analysis_type: "security-incident"
 severity: "high"
 asns: ["AS402425", "AS198474", "AS401152"]

@@ -1,7 +1,7 @@
 ---
 title: "{{ replace .File.ContentBaseName "-" " " | title }}"
 date: {{ .Date }}
-draft: true
+draft: false
 analysis_type: "policy-analysis"
 policy_scope: ""        # 例：跨境互联 / 境内监管 / IXP 接入
 regulators: []          # 例：["MIIT", "FCC"]
