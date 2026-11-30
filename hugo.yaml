@@ -3,3 +3,8 @@ locale: cn-zh
 title: BGP Events Analysis
 theme: ["PaperMod"]
 
+# 放行裸 HTML
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
