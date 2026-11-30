@@ -22,7 +22,7 @@ markup:
 
 # 让首页输出 JSON 给搜索用
 outputs:
-  home: ["HTML", "RSS", "JSON"]
+  home: ["HTML", "RSS"]
   section: ["HTML", "RSS"]
 
 params:
@@ -35,9 +35,9 @@ params:
   ShowPostNavLinks: true
   ShowCodeCopyButtons: true
   ShowShareButtons: true
-  DateFormat: "2026-11-30"
+  DateFormat: "2006-01-02"
   author: "Basil Guo"
-
+  search: false # 不使用papermod自带fuse搜索
   homeInfoParams:
     Title: "Hi 👋"
     Content: "欢迎来到我的博客"
@@ -55,8 +55,8 @@ menu:
       url: "/search/"
       weight: 5
     - identifier: posts
-      name: "文章"
-      url: "/posts/"
+      name: "事件"
+      url: "/events/"
       weight: 10
     - identifier: archives
       name: "归档"

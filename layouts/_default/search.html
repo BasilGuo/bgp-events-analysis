@@ -1,0 +1,29 @@
+{{ define "main" }}
+<section class="page">
+  <header><h1>{{ .Title }}</h1></header>
+
+  <link href="{{ "pagefind/pagefind-ui.css" | relURL }}" rel="stylesheet" />
+  <script src="{{ "pagefind/pagefind-ui.js" | relURL }}"></script>
+  <div id="pagefind-search"></div>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      if (typeof PagefindUI === 'undefined') {
+        document.getElementById('pagefind-search').innerHTML =
+          '<p style="color:#c00">Pagefind 脚本未加载：请确认已运行 <code>npx pagefind --site public --force-language zh</code>，且通过静态服务器访问 public/ 目录。</p>';
+        return;
+      }
+      new PagefindUI({
+        element: "#pagefind-search",
+        showSubResults: true,
+        showImages: false,
+        translations: {
+          placeholder: "输入关键词搜索…",
+          zero_results: "没有找到“[SEARCH_TERM]”相关内容"
+        }
+      });
+    });
+  </script>
+
+  {{ .Content }}
+</section>
+{{ end }}

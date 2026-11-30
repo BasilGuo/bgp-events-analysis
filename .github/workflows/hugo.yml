@@ -60,6 +60,14 @@ jobs:
             --minify \
             --baseURL "${{ steps.pages.outputs.base_url }}/"
 
+      - name: Setup Node (for Pagefind)
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Build Pagefind index (Chinese)
+        run: npx -y pagefind --site public --force-language zh
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
