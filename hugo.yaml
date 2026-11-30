@@ -3,8 +3,70 @@ locale: cn-zh
 title: BGP Events Analysis
 theme: ["PaperMod"]
 
-# 放行裸 HTML
+# 中文优化
+hasCJKLanguage: true
+enableEmoji: true
+enableRobotsTXT: true
+timeZone: "Asia/Shanghai"
+
+# 裸 HTML 关键项
 markup:
   goldmark:
     renderer:
-      unsafe: true
+      unsafe: true          # 允许 md 里直接写 <div>/<iframe>/<script>
+    extensions:
+      typographer: false    # 中文站点建议关，避免引号被转成智能引号
+  highlight:
+    noClasses: false        # 配合自定义 CSS 高亮
+    style: "github"
+
+# 让首页输出 JSON 给搜索用
+outputs:
+  home: ["HTML", "RSS", "JSON"]
+  section: ["HTML", "RSS"]
+
+params:
+  env: "production"
+  defaultTheme: "auto"
+  ShowReadingTime: true
+  ShowToc: true
+  TocOpen: false
+  ShowBreadCrumbs: true
+  ShowPostNavLinks: true
+  ShowCodeCopyButtons: true
+  ShowShareButtons: true
+  DateFormat: "2026-11-30"
+  author: "Basil Guo"
+
+  homeInfoParams:
+    Title: "Hi 👋"
+    Content: "欢迎来到我的博客"
+
+  socialIcons:
+    - name: "github"
+      url: "https://github.com/BasilGuo"
+    - name: "rss"
+      url: "/index.xml"
+
+menu:
+  main:
+    - identifier: search
+      name: "搜索"
+      url: "/search/"
+      weight: 5
+    - identifier: posts
+      name: "文章"
+      url: "/posts/"
+      weight: 10
+    - identifier: archives
+      name: "归档"
+      url: "/archives/"
+      weight: 20
+    - identifier: tags
+      name: "标签"
+      url: "/tags/"
+      weight: 30
+    - identifier: about
+      name: "关于"
+      url: "/about/"
+      weight: 40
