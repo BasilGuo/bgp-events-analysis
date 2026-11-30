@@ -1,0 +1,6 @@
+{{- /* 单条事件：date 参数 + 内容，date 不做任何解析，写什么显示什么 */ -}}
+{{- $date := .Get "date" | default "" -}}
+<div class="timeline-item">
+      {{- with $date }}<b class="timeline-item-date">{{ . }}</b>　{{ end -}}
+        <span class="timeline-item-content">{{ .Inner | safeHTML }}</span>
+</div>

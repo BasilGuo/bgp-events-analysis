@@ -1,0 +1,5 @@
+baseURL: https://bgp-events.basilguo.github.io/
+locale: cn-zh
+title: BGP Events Analysis
+theme: ["PaperMod"]
+

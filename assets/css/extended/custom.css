@@ -1,0 +1,44 @@
+/* ===== timeline ===== */
+.timeline {
+  border-left: 2px solid #c9d8e6;
+  margin: 18px 0 8px 8px;
+  padding-left: 20px;
+}
+
+.timeline .timeline-item {
+  position: relative;
+  margin: 0 0 17px;
+}
+
+.timeline .timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -27px;
+  top: 8px;
+  width: 10px;
+  height: 10px;
+  background: #2b6799;
+  border: 3px solid #eaf2f8;
+  border-radius: 50%;
+}
+
+.timeline .timeline-item-date {
+  color: #245b8a;
+  font-weight: 600;
+}
+
+.timeline .timeline-item-content {
+  /* 内容区，按需调整 */
+}
+
+/* 深色模式（PaperMod 用 data-theme） */
+[data-theme="dark"] .timeline {
+  border-left-color: #3a4a5a;
+}
+[data-theme="dark"] .timeline-item::before {
+  background: #4a9ee0;
+  border-color: #1a2330;
+}
+[data-theme="dark"] .timeline-item-date {
+  color: #7fb8e8;
+}

@@ -1,0 +1,4 @@
+{{- /* timeline 容器：把内部 timeline-item 包进 .timeline, timeline-item 原样输出不二次解析 */ -}}
+<div class="timeline">
+      {{- .Inner | safeHTML }}
+</div>
